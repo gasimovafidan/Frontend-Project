@@ -1,0 +1,42 @@
+
+@media (max-width: 991px) {
+    .banner-wrapper {
+        flex-direction: column;
+    }
+
+    .banner-section {
+        padding-top: 80px;
+    }
+}
+
+@media (max-width: 575px) {
+    .banner-section {
+        padding-top: 50px;
+    }
+
+    .banner-right {
+        right: 15px;
+    }
+
+    .banner-left {
+        left: 15px;
+    }
+
+    .banner-right h2,
+    .banner-left h2 {
+        font-size: 22px;
+        line-height: 28px;
+        margin-bottom: 10px;
+    }
+
+    .banner-right h2 span,
+    .banner-small {
+        font-size: 18px;
+    }
+
+    .banner-btn {
+        padding: 0 15px;
+        font-size: 11px;
+        line-height: 26px;
+    }
+}
