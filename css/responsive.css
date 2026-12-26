@@ -143,3 +143,77 @@
         font-size: 14px;
     }
 }
+/* Christmas Blog Responsive */
+
+@media (max-width: 991px) {
+
+    .blog-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 30px;
+    }
+
+    .blog-section {
+        padding: 70px 0;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .blog-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-section {
+        padding: 50px 0;
+    }
+
+    .blog-content h3 {
+        font-size: 20px;
+    }
+}
+/* Footer Responsive */
+
+@media (max-width: 991px) {
+
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        padding: 60px 0;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 50px 0;
+    }
+
+    .footer-widget h3 {
+        margin-top: 0;
+        font-size: 20px;
+        padding-bottom: 15px;
+    }
+
+    .footer-widget p {
+        font-size: 13px;
+    }
+
+}
+@media (max-width: 991px) {
+
+    .search-box.active {
+        width: 170px;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .search-box.active {
+        width: 150px;
+    }
+
+}

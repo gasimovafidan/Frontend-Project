@@ -12,6 +12,7 @@
     <script src="./js/main.js" defer></script>
     <script src="./js/cart.js" defer></script>
     <script src="./js/wishlist.js" defer></script>
+    <script src="./js/search.js" defer></script>
 </head>
 
 <body>
@@ -167,6 +168,33 @@
                             </li>
 
                         </ul>
+                        <div class="search-wrapper">
+
+    <button class="search-btn"
+            aria-label="Search"
+            aria-expanded="false"
+            aria-controls="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+
+    <div class="search-box" id="search-box">
+
+    <div class="search-input-wrapper">
+
+        <input type="search"
+               class="search-input"
+               placeholder="Search..."
+               aria-label="Search products">
+
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+    </div>
+
+    <div class="search-results"></div>
+
+</div>
+
+</div>
                     </nav>
 
                 </div>
@@ -459,7 +487,7 @@
         </section>
         
 
-        <section class="reviews-section">
+        <section class="reviews-section" id="reviews">
     <div class="container">
 
         <div class="section-title">
@@ -555,11 +583,219 @@
     </div>
 </section>
 
+
+<section class="blog-section" id="blog">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Christmas Blog</h2>
+        </div>
+
+        <div class="blog-wrapper">
+
+            <!-- Blog 1 -->
+            <article class="blog-card">
+
+                <div class="blog-image">
+                    <img src="./assets/images/blog/1.jpg" alt="Christmas Blog">
+                </div>
+
+                <div class="blog-content">
+
+                    <div class="blog-date">
+                        <span>Published on:</span>
+                        <time datetime="2017-05-25">25 May 2017</time>
+                    </div>
+
+                    <h3>If you are going to use a passage.</h3>
+
+                    <p>
+                        If you are going to use a passage of Lorem Ipsum,
+                        you need to be sure there isn't anything embarrassing
+                        hidden in the middle text. All the Lorem Ipsum.
+                    </p>
+
+                    <details>
+                        <summary class="read-more">Read More</summary>
+                        <p>
+                            Discover new ways to celebrate Christmas
+                            with beautiful decorations and special gifts.
+                        </p>
+                    </details>
+
+                </div>
+
+            </article>
+
+            <!-- Blog 2 -->
+            <article class="blog-card">
+
+                <div class="blog-image">
+                    <img src="./assets/images/blog/2.jpg" alt="Christmas Blog">
+                </div>
+
+                <div class="blog-content">
+
+                    <div class="blog-date">
+                        <span>Published on:</span>
+                        <time datetime="2017-05-25">25 May 2017</time>
+                    </div>
+
+                    <h3>Ut enim ad minima veniam, quis.</h3>
+
+                    <p>
+                        If you are going to use a passage of Lorem Ipsum,
+                        you need to be sure there isn't anything embarrassing
+                        hidden in the middle text. All the Lorem Ipsum.
+                    </p>
+
+                    <details>
+                        <summary class="read-more">Read More</summary>
+                        <p>
+                            Find the perfect Christmas presents for
+                            your family and friends this holiday season.
+                        </p>
+                    </details>
+
+                </div>
+
+            </article>
+
+            <!-- Blog 3 -->
+            <article class="blog-card">
+
+                <div class="blog-image">
+                    <img src="./assets/images/blog/3.jpg" alt="Christmas Blog">
+                </div>
+
+                <div class="blog-content">
+
+                    <div class="blog-date">
+                        <span>Published on:</span>
+                        <time datetime="2017-05-25">25 May 2017</time>
+                    </div>
+
+                    <h3>At vero eos et accusamus et iusto</h3>
+
+                    <p>
+                        If you are going to use a passage of Lorem Ipsum,
+                        you need to be sure there isn't anything embarrassing
+                        hidden in the middle text. All the Lorem Ipsum.
+                    </p>
+
+                    <details>
+                        <summary class="read-more">Read More</summary>
+                        <p>
+                            Make your home more festive with Christmas
+                            trees, candles and colorful lights.
+                        </p>
+                    </details>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
     </main>
 
-    <footer>
+    <footer class="footer-section">
 
-    </footer>
+    <div class="container">
+
+        <!-- Footer Top -->
+        <div class="footer-top">
+
+            <!-- Footer About -->
+            <div class="footer-widget" id="about">
+
+                <a href="./index.html">
+                    <img src="./assets/images/footer/footer-logo.png"
+                         alt="Christ Logo">
+                </a>
+
+                <p>
+                    Contrary to popular belief, Lorem Ipsum is nosimply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over Lorem Ipsum is nosimply random text.
+                </p>
+
+            </div>
+
+            <!-- Information -->
+            <div class="footer-widget">
+
+                <h3>Information</h3>
+
+                <ul>
+                    <li><a href="./index.html#about">About us</a></li>
+                    <li><a href="./shop.html">Services</a></li>
+                    <li><a href="./index.html#about">Team member</a></li>
+                    <li><a href="./index.html#reviews">Client</a></li>
+                    <li><a href="./index.html#blog">Portfolio</a></li>
+                    <li><a href="./contact.html">Contact us</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Categories -->
+            <div class="footer-widget">
+
+                <h3>Categories</h3>
+
+                <ul>
+                    <li><a href="./shop.html">Costumes</a></li>
+                    <li><a href="./shop.html">Lights</a></li>
+                    <li><a href="./shop.html">Gifts</a></li>
+                    <li><a href="./shop.html">Christmas Trees</a></li>
+                    <li><a href="./shop.html">Decorations</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Contact Us -->
+            <div class="footer-widget">
+
+                <h3>Contact Us</h3>
+
+                <address>
+                    <ul>
+                        <li>
+                            <span>Address:</span>
+                            House 09, Road 3, Dhaka
+                        </li>
+
+                        <li>
+                            <span>Phone:</span>
+                            <a href="tel:+99859658589">
+                                +99 859 658 589
+                            </a>
+                        </li>
+
+                        <li>
+                            <span>Fax:</span>
+                            +55 784 7585
+                        </li>
+
+                        <li>
+                            <span>Email:</span>
+                            <a href="mailto:christ@email.com">
+                                christ@email.com
+                            </a>
+                        </li>
+                    </ul>
+                </address>
+
+            </div>
+
+        </div>
+
+       
+
+    </div>
+
+</footer>
 
 </body>
 
