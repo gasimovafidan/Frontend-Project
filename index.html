@@ -55,10 +55,32 @@
 
                         <button class="wishlist-btn">Wishlist</button>
 
-                        <button class="cart-btn" aria-label="Shopping cart">
-                            <i class="fa-solid fa-cart-shopping"></i>
-                            <span class="cart-count">0</span>
-                        </button>
+                        <!-- Shopping Cart -->
+<div class="cart-wrapper">
+
+    <button class="cart-btn"
+            aria-label="Shopping cart"
+            aria-expanded="false"
+            aria-controls="cart-dropdown">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="cart-count">0</span>
+    </button>
+
+    <!-- Cart Dropdown -->
+    <div class="cart-dropdown" id="cart-dropdown">
+
+        <div class="cart-items">
+
+        </div>
+
+        <div class="cart-total">
+            <h4>Total</h4>
+            <span class="total-price">$0</span>
+        </div>
+
+    </div>
+
+</div>
                     </div>
 
                 </div>
