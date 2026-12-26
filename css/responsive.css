@@ -40,3 +40,45 @@
         line-height: 26px;
     }
 }
+
+/* Featured Products Responsive */
+
+@media (max-width: 991px) {
+
+    .featured-products {
+        padding: 70px 0;
+    }
+
+    .products-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 25px;
+    }
+
+    .section-title {
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .featured-products {
+        padding: 50px 0;
+    }
+
+    .products-wrapper {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .product-details h3 {
+        font-size: 18px;
+    }
+
+    .product-price {
+        font-size: 22px;
+    }
+}
