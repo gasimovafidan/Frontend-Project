@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Christ Christmas Gift Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/product-details.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <script src="./js/main.js" defer></script>
+    <script src="./js/product-details.js" defer></script>
+    <script src="./js/cart.js" defer></script>
+    <script src="./js/wishlist.js" defer></script>
+    <script src="./js/search.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-wrapper">
+
+
+                    <div class="header-social">
+                        <a href="https://www.facebook.com/">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="https://twitter.com/">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="https://www.pinterest.com/">
+                            <i class="fa-brands fa-pinterest-p"></i>
+                        </a>
+                    </div>
+
+
+                    <div class="header-logo">
+                        <a href="./index.html">
+                            <img src="./assets/images/logo.png" alt="Christ Logo">
+                        </a>
+                    </div>
+
+
+                    <div class="header-actions">
+                        <button class="account-btn">My Account</button>
+
+                        <!-- Wishlist Start -->
+                        <div class="wishlist-wrapper">
+
+                            <button class="wishlist-btn" aria-expanded="false" aria-controls="wishlist-dropdown">
+                                Wishlist (<span class="wishlist-count">0</span>)
+                            </button>
+
+                            <div class="wishlist-dropdown" id="wishlist-dropdown">
+
+                                <div class="wishlist-items">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <!-- Wishlist End -->
+
+                        <!-- Shopping Cart -->
+                        <div class="cart-wrapper">
+
+                            <button class="cart-btn" aria-label="Shopping cart" aria-expanded="false"
+                                aria-controls="cart-dropdown">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                <span class="cart-count">0</span>
+                            </button>
+
+                            <!-- Cart Dropdown -->
+                            <div class="cart-dropdown" id="cart-dropdown">
+
+                                <div class="cart-items">
+
+                                </div>
+
+                                <div class="cart-total">
+                                    <h4>Total</h4>
+                                    <span class="total-price">$0</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="navbar-wrapper">
+            <div class="header-bottom">
+                <div class="container">
+
+                    <nav class="navbar">
+                        <div class="sticky-logo">
+                            <a href="./index.html">
+                                <img src="./assets/images/logo.png" alt="Christ Logo">
+                            </a>
+                        </div>
+                        <!-- Mobile Menu Button -->
+                        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"
+                            aria-controls="nav-menu">
+
+                            <i class="fa-solid fa-bars"></i>
+
+                        </button>
+                        <ul class="nav-menu" id="nav-menu">
+
+                            <!-- Home -->
+                            <li>
+                                <a href="./index.html">Home</a>
+                            </li>
+
+                            <!-- Shop -->
+                            <li class="dropdown">
+                                <a href="./shop.html" class="active">Shop</a>
+
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a href="./shop.html">Shop Page</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="./product-details.html">Product Details</a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <!-- About -->
+                            <li>
+                                <a href="./index.html#about">About</a>
+                            </li>
+
+                            <!-- Pages -->
+                            <li class="dropdown">
+                                <button class="dropdown-btn">Pages</button>
+
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <button class="menu-cart-btn">Cart</button>
+                                    </li>
+                                    <li>
+                                        <button class="menu-wishlist-btn">Wishlist</button>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <!-- Blog -->
+                            <li>
+                                <a href="./index.html#blog">Blog</a>
+                            </li>
+
+                            <!-- Contact -->
+                            <li>
+                                <a href="./contact.html">Contact</a>
+                            </li>
+
+                        </ul>
+                        <div class="search-wrapper">
+
+                            <button class="search-btn" aria-label="Search" aria-expanded="false"
+                                aria-controls="search-box">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+
+                            <div class="search-box" id="search-box">
+
+                                <div class="search-input-wrapper">
+
+                                    <input type="search" class="search-input" placeholder="Search..."
+                                        aria-label="Search products">
+
+                                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+                                </div>
+
+                                <div class="search-results"></div>
+
+                            </div>
+
+                        </div>
+                    </nav>
+
+                </div>
+            </div>
+        </div>
+
+    </header>
+    <main>
+
+        <!-- Page Banner Start -->
+        <section class="page-banner">
+            <div class="container">
+                <h1>Product Details</h1>
+            </div>
+        </section>
+        <!-- Page Banner End -->
+
+        <section class="single-product">
+            <div class="container">
+
+                <div class="single-product-wrapper">
+
+                    <!-- Product Gallery -->
+                    <div class="product-gallery">
+
+                        <!-- Small Images -->
+                        <div class="product-thumbnails">
+
+                            <button class="thumbnail active" data-image="1">
+                                <img src="./assets/images/product-details/thumb-1.jpg" alt="Candle 1">
+                            </button>
+
+                            <button class="thumbnail" data-image="2">
+                                <img src="./assets/images/product-details/thumb-2.jpg" alt="Candle 2">
+                            </button>
+
+                            <button class="thumbnail" data-image="3">
+                                <img src="./assets/images/product-details/thumb-3.jpg" alt="Candle 3">
+                            </button>
+
+                            <button class="thumbnail" data-image="4">
+                                <img src="./assets/images/product-details/thumb-4.jpg" alt="Candle 4">
+                            </button>
+
+                        </div>
+
+                        <!-- Main Image -->
+                        <div class="main-product-image">
+                            <img src="./assets/images/product-details/1.jpg" alt="Holiday Candle" id="main-product-img">
+                        </div>
+
+                    </div>
+
+
+                    <div class="single-product-content">
+
+                        <!-- Product Name -->
+                        <h2 class="detail-title">Holiday Candle</h2>
+
+                        <!-- Product Rating -->
+                        <div class="product-rating" aria-label="5 out of 5 stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <!-- Product Price -->
+                        <span class="detail-price">$38</span>
+
+                        <!-- Product Description -->
+                        <div class="product-description">
+                            <p>
+                                There are many variations of passages of Lorem Ipsum
+                                available, majority have suffered alteration in some
+                                form, by injected humour, or randomised words which
+                                don't look even slightly believable.
+                            </p>
+                        </div>
+
+                        <!-- Product Colors -->
+                        <fieldset class="product-colors">
+
+                            <legend>Select Color</legend>
+
+                            <div class="color-options">
+
+                                <input type="radio" name="color" value="mint" class="color-mint" aria-label="Mint"
+                                    checked>
+
+                                <input type="radio" name="color" value="green" class="color-green" aria-label="Green">
+
+                                <input type="radio" name="color" value="red" class="color-red" aria-label="Red">
+
+                                <input type="radio" name="color" value="black" class="color-black" aria-label="Black">
+
+                            </div>
+
+                        </fieldset>
+
+                        <!-- Quantity and Cart -->
+                        <div class="product-purchase">
+
+                            <div class="product-quantity">
+
+                                <button class="decrease-btn" aria-label="Decrease quantity">
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+
+                                <input type="number" id="quantity" value="1" min="1" max="99" aria-label="Quantity"
+                                    readonly>
+
+                                <button class="increase-btn" aria-label="Increase quantity">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+
+                            </div>
+
+                            <button class="detail-cart-btn">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                        <!-- Product Actions -->
+                        <div class="product-actions">
+
+                            <a href="mailto:?subject=Holiday%20Candle">
+                                <i class="fa-regular fa-envelope"></i>
+                                Email to a friend
+                            </a>
+
+                            <button class="detail-wishlist-btn">
+                                <i class="fa-regular fa-heart"></i>
+                                Wishlist
+                            </button>
+
+                            <button class="print-btn">
+                                <i class="fa-solid fa-print"></i>
+                                Print
+                            </button>
+
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="product-share">
+
+                            <span>Share :</span>
+
+                            <a href="https://www.facebook.com/" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+
+                            <a href="https://twitter.com/" aria-label="Twitter">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+
+                            <a href="https://www.instagram.com/" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                            <a href="https://www.pinterest.com/" aria-label="Pinterest">
+                                <i class="fa-brands fa-pinterest-p"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+    </main>
+    <footer class="footer-section">
+
+        <div class="container">
+
+            <!-- Footer Top -->
+            <div class="footer-top">
+
+                <!-- Footer About -->
+                <div class="footer-widget" id="about">
+
+                    <a href="./index.html">
+                        <img src="./assets/images/footer/footer-logo.png" alt="Christ Logo">
+                    </a>
+
+                    <p>
+                        Contrary to popular belief, Lorem Ipsum is nosimply random text. It has roots in a piece of
+                        classical Latin literature from 45 BC, making it over Lorem Ipsum is nosimply random text.
+                    </p>
+
+                </div>
+
+                <!-- Information -->
+                <div class="footer-widget">
+
+                    <h3>Information</h3>
+
+                    <ul>
+                        <li><a href="./index.html#about">About us</a></li>
+                        <li><a href="./shop.html">Services</a></li>
+                        <li><a href="./index.html#about">Team member</a></li>
+                        <li><a href="./index.html#reviews">Client</a></li>
+                        <li><a href="./index.html#blog">Portfolio</a></li>
+                        <li><a href="./contact.html">Contact us</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- Categories -->
+                <div class="footer-widget">
+
+                    <h3>Categories</h3>
+
+                    <ul>
+                        <li><a href="./shop.html">Costumes</a></li>
+                        <li><a href="./shop.html">Lights</a></li>
+                        <li><a href="./shop.html">Gifts</a></li>
+                        <li><a href="./shop.html">Christmas Trees</a></li>
+                        <li><a href="./shop.html">Decorations</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- Contact Us -->
+                <div class="footer-widget">
+
+                    <h3>Contact Us</h3>
+
+                    <address>
+                        <ul>
+                            <li>
+                                <span>Address:</span>
+                                House 09, Road 3, Dhaka
+                            </li>
+
+                            <li>
+                                <span>Phone:</span>
+                                <a href="tel:+99859658589">
+                                    +99 859 658 589
+                                </a>
+                            </li>
+
+                            <li>
+                                <span>Fax:</span>
+                                +55 784 7585
+                            </li>
+
+                            <li>
+                                <span>Email:</span>
+                                <a href="mailto:christ@email.com">
+                                    christ@email.com
+                                </a>
+                            </li>
+                        </ul>
+                    </address>
+
+                </div>
+
+            </div>
+
+
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
