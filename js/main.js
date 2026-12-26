@@ -45,3 +45,44 @@ if (headerBottom && headerTop) {
         }
     });
 }
+
+// Customer Reviews Slider
+
+const reviewsTrack = document.querySelector(".reviews-track");
+const reviewDots = document.querySelectorAll(".review-dot");
+
+reviewDots.forEach((dot, index) => {
+
+    dot.addEventListener("click", () => {
+
+        reviewsTrack.style.transform = `translateX(-${index * 100}%)`;
+
+        reviewDots.forEach((item) => {
+            item.classList.remove("active");
+        });
+
+        dot.classList.add("active");
+
+    });
+
+});
+
+// Newsletter Form
+
+const newsletterForm = document.querySelector(".newsletter-form");
+const newsletterMessage = document.querySelector(".newsletter-message");
+
+if (newsletterForm) {
+
+    newsletterForm.addEventListener("submit", (event) => {
+
+        event.preventDefault();
+
+        newsletterMessage.textContent =
+            "Email is valid. Demo mode — no subscription was sent.";
+
+        newsletterForm.reset();
+
+    });
+
+}

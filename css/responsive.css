@@ -82,3 +82,64 @@
         font-size: 22px;
     }
 }
+
+/* Customer Reviews Responsive */
+
+@media (max-width: 767px) {
+
+    .reviews-section {
+        padding: 60px 0;
+    }
+
+    .review img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .review p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .review h3 {
+        font-size: 18px;
+    }
+}
+
+/* Newsletter Responsive */
+
+@media (max-width: 767px) {
+
+    .newsletter-section {
+        padding: 60px 0;
+    }
+
+    .newsletter-form input {
+        width: 250px;
+    }
+
+    .newsletter-form button {
+        padding: 10px 25px;
+    }
+}
+
+@media (max-width: 479px) {
+
+    .newsletter-form {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        text-align: center;
+    }
+
+    .newsletter-form button {
+        width: 100%;
+    }
+
+    .newsletter-section .section-title p {
+        font-size: 14px;
+    }
+}
