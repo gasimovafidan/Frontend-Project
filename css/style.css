@@ -1323,3 +1323,16 @@ img {
     font-size: 14px;
     color: #7d7d7d;
 }
+
+/* Mobile Menu Button */
+
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    color: #4d4d4d;
+    transition: 0.3s;
+}
+
+.menu-toggle:hover {
+    color: #e11515;
+}

@@ -86,3 +86,43 @@ if (newsletterForm) {
     });
 
 }
+// Mobile Menu
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navMenu = document.querySelector(".nav-menu");
+const menuIcon = menuToggle.querySelector("i");
+
+function toggleMenu(isOpen) {
+
+    navMenu.classList.toggle("active", isOpen);
+
+    menuIcon.classList.toggle("fa-bars", !isOpen);
+    menuIcon.classList.toggle("fa-xmark", isOpen);
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+}
+
+menuToggle.addEventListener("click", () => {
+
+    const isOpen = navMenu.classList.contains("active");
+
+    toggleMenu(!isOpen);
+
+});
+document.addEventListener("click", (event) => {
+
+    if (!event.target.closest(".navbar")) {
+        toggleMenu(false);
+    }
+
+});
+navMenu.querySelectorAll("a").forEach((link) => {
+
+    link.addEventListener("click", () => {
+        toggleMenu(false);
+    });
+
+});
+document.querySelector(".search-btn").addEventListener("click", () => {
+    toggleMenu(false);
+});
