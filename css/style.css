@@ -1336,3 +1336,24 @@ img {
 .menu-toggle:hover {
     color: #e11515;
 }
+
+
+/* Page Banner */
+
+.page-banner {
+    width: 100%;
+    padding: 150px 0;
+    background-image: url("../assets/images/bg/page-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+.page-banner h1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    line-height: 1;
+}

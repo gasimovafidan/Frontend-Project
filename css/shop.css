@@ -1,0 +1,59 @@
+
+
+.shop-products {
+    padding: 120px 0;
+}
+
+
+
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.pagination ul {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pagination ul li a {
+    display: block;
+    width: 26px;
+    height: 26px;
+    line-height: 26px;
+    text-align: center;
+    font-size: 14px;
+    color: #7d7d7d;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.pagination ul li.active a {
+    background-color: #dae0e8;
+}
+
+.pagination ul li a:hover {
+    background-color: #dae0e8;
+}
+
+.pagination ul li.next-page a {
+    background-color: #4d4d4d;
+    color: #ffffff;
+}
+
+.pagination ul li.next-page a:hover {
+    background-color: #83a931;
+}
+
+.pagination ul li.next-page i {
+    font-size: 16px;
+    line-height: 26px;
+}
+
+.shop-products {
+    padding: 120px 0;
+    background-color: #eff2f4;
+}

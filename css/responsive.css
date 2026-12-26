@@ -421,3 +421,54 @@
         font-size: 12px;
     }
 }
+
+/* Shop Page Responsive */
+
+@media (max-width: 991px) {
+
+    .shop-products {
+        padding: 80px 0;
+    }
+
+    .pagination {
+        margin-top: 60px;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .shop-products {
+        padding: 50px 0;
+    }
+
+    .pagination {
+        margin-top: 40px;
+    }
+
+    .pagination ul {
+        gap: 5px;
+    }
+
+}
+@media (max-width: 991px) {
+    .page-banner {
+        padding: 120px 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .page-banner {
+        padding: 100px 0;
+    }
+
+    .page-banner h1 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 479px) {
+    .page-banner {
+        padding: 60px 0;
+    }
+}
