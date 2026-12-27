@@ -264,3 +264,18 @@
     color: #83a931;
 }
 
+
+.main-product-image {
+    max-width: 450px;
+}
+
+.main-product-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.detail-cart-btn.added {
+    background-color: #83a931;
+    color: #ffffff;
+}
