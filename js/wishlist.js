@@ -1,6 +1,8 @@
 // Wishlist
 
-const wishlistButtons = document.querySelectorAll(".product-wishlist");
+const wishlistButtons = document.querySelectorAll(
+    ".product-wishlist, .detail-wishlist-btn"
+);
 const wishlistCount = document.querySelector(".wishlist-count");
 
 const wishlistBtn = document.querySelector(".wishlist-btn");
@@ -9,33 +11,54 @@ const wishlistItems = document.querySelector(".wishlist-items");
 
 let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
 
+function getWishlistProduct(button) {
+
+    if (button.matches(".detail-wishlist-btn")) {
+
+        return {
+            id: selectedProduct.id,
+            name: selectedProduct.name,
+            price: selectedProduct.price,
+            image: selectedProduct.image
+        };
+
+    }
+
+    const card = button.closest(".product-card");
+
+    return {
+        id: card.dataset.id,
+        name: card.querySelector("h3").textContent.trim(),
+        price: Number(
+            card.querySelector(".product-price").textContent.replace("$", "")
+        ),
+        image: card.querySelector("img").getAttribute("src")
+    };
+
+}
+
 // Add or Remove Wishlist Product
 
 wishlistButtons.forEach((button) => {
 
     button.addEventListener("click", () => {
 
-        const card = button.closest(".product-card");
-
-        const product = {
-            id: card.dataset.id,
-            name: card.querySelector("h3").textContent.trim(),
-            price: Number(
-                card.querySelector(".product-price").textContent.replace("$", "")
-            ),
-            image: card.querySelector("img").getAttribute("src")
-        };
+        const product = getWishlistProduct(button);
 
         const existingProduct = wishlist.find(
             (item) => item.id === product.id
         );
 
         if (existingProduct) {
+
             wishlist = wishlist.filter(
                 (item) => item.id !== product.id
             );
+
         } else {
+
             wishlist.push(product);
+
         }
 
         localStorage.setItem("wishlist", JSON.stringify(wishlist));
@@ -43,6 +66,7 @@ wishlistButtons.forEach((button) => {
         updateWishlist();
 
     });
+
 });
 
 // Update Wishlist
@@ -53,9 +77,7 @@ function updateWishlist() {
 
     wishlistButtons.forEach((button) => {
 
-        const card = button.closest(".product-card");
-
-        const productId = card.dataset.id;
+        const productId = getWishlistProduct(button).id;
 
         const isFavorite = wishlist.some(
             (item) => item.id === productId
@@ -63,22 +85,30 @@ function updateWishlist() {
 
         const icon = button.querySelector("i");
 
+        button.setAttribute("aria-pressed", isFavorite);
+
         if (isFavorite) {
+
             button.classList.add("active");
 
             icon.classList.remove("fa-regular");
             icon.classList.add("fa-solid");
 
             button.setAttribute("aria-label", "Remove from wishlist");
+
         } else {
+
             button.classList.remove("active");
 
             icon.classList.remove("fa-solid");
             icon.classList.add("fa-regular");
 
             button.setAttribute("aria-label", "Add to wishlist");
+
         }
+
     });
+
     displayWishlist();
 }
 

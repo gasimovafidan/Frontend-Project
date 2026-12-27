@@ -126,3 +126,37 @@ navMenu.querySelectorAll("a").forEach((link) => {
 document.querySelector(".search-btn").addEventListener("click", () => {
     toggleMenu(false);
 });
+
+// Mobile Menu Cart and Wishlist
+
+function connectListMenu(menuSelector, headerSelector) {
+
+    const menuButton = document.querySelector(menuSelector);
+    const headerButton = document.querySelector(headerSelector);
+
+    menuButton.addEventListener("click", (event) => {
+
+        event.stopPropagation();
+
+        toggleMenu(false);
+
+        window.scrollTo({
+            top: 0,
+            behavior: "instant"
+        });
+
+        headerButton.focus({
+            preventScroll: true
+        });
+
+        if (headerButton.getAttribute("aria-expanded") !== "true") {
+            headerButton.click();
+        }
+
+    });
+
+}
+
+connectListMenu(".menu-cart-btn", ".cart-btn");
+
+connectListMenu(".menu-wishlist-btn", ".wishlist-btn");

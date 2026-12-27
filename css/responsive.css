@@ -655,3 +655,27 @@
     }
 
 }
+
+/* Cart and Wishlist Responsive */
+
+@media (max-width: 991px) {
+
+    .menu-toggle,
+    .cart-btn,
+    .remove-wishlist,
+    .remove-cart {
+        min-width: 28px;
+        min-height: 28px;
+    }
+
+    .wishlist-dropdown,
+    .cart-dropdown {
+        position: fixed;
+        top: 70px;
+        right: 5vw;
+        max-width: 90vw;
+        max-height: calc(100dvh - 85px);
+        overflow-y: auto;
+    }
+
+}
