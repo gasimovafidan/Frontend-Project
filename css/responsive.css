@@ -593,3 +593,65 @@
     }
 
 }
+
+/* Contact Page Responsive */
+
+@media (max-width: 991px) {
+
+    .contact-section {
+        padding-top: 80px;
+    }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 50px;
+    }
+
+    .contact-info {
+        padding-right: 0;
+    }
+
+    .contact-form {
+        padding-left: 0;
+        padding-top: 40px;
+        border-left: none;
+        border-top: 1px solid #e9e9e9;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .contact-section {
+        padding-top: 60px;
+    }
+
+    .contact-wrapper {
+        padding: 30px;
+    }
+
+    .contact-map {
+        height: 400px;
+        margin-top: -100px;
+    }
+
+}
+
+@media (max-width: 479px) {
+
+    .contact-wrapper {
+        padding: 25px 20px;
+    }
+
+    .contact-info h2,
+    .contact-form h2 {
+        font-size: 18px;
+    }
+
+    .contact-info p,
+    .contact-info ul li {
+        font-size: 13px;
+    }
+
+}
