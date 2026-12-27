@@ -136,3 +136,14 @@ cartItems.addEventListener("click", (event) => {
     updateCartCount();
     displayCart();
 });
+
+// Refresh Cart When Returning to Page
+
+window.addEventListener("pageshow", () => {
+
+    cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    updateCartCount();
+    displayCart();
+
+});

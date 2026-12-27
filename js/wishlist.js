@@ -212,3 +212,13 @@ wishlistItems.addEventListener("click", (event) => {
     updateCartCount();
     displayCart();
 });
+
+// Refresh Wishlist When Returning to Page
+
+window.addEventListener("pageshow", () => {
+
+    wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    updateWishlist();
+
+});

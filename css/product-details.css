@@ -279,3 +279,108 @@
     background-color: #83a931;
     color: #ffffff;
 }
+
+/* Product Tabs Start */
+
+.product-tabs {
+    margin-top: 60px;
+}
+
+.tab-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    position: relative;
+    padding-bottom: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #7d7d7d;
+    transition: 0.3s;
+}
+
+.tab-btn:hover {
+    color: #4d4d4d;
+}
+
+.tab-btn.active {
+    color: #83a931;
+}
+
+.tab-btn::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #83a931;
+    transition: 0.3s;
+}
+
+.tab-btn.active::before {
+    width: 30px;
+}
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+    animation: fadeIn 0.4s ease;
+}
+
+.tab-content p {
+    font-size: 14px;
+    line-height: 26px;
+    color: #7d7d7d;
+}
+
+/* Product Table */
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.product-table th,
+.product-table td {
+    padding: 15px;
+    border: 1px solid #d6dee7;
+    text-align: left;
+    font-size: 14px;
+    color: #7d7d7d;
+}
+
+.product-table th {
+    width: 35%;
+    font-weight: 700;
+    color: #4d4d4d;
+}
+
+.product-table tr:nth-child(odd) {
+    background-color: #e5e9ee;
+}
+/* Review Button */
+
+.review-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #4d4d4d;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.review-btn:hover {
+    background-color: #83a931;
+}
+
+/* Product Tabs End */
